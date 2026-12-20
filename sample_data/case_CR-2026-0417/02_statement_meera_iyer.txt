@@ -1,0 +1,19 @@
+*** FICTIONAL DOCUMENT - SYNTHETIC DATA CREATED FOR HACKDAY 2.0 DEMO ***
+
+STATEMENT OF WITNESS / VICTIM
+Case: FIR No. 0417/2026
+Name: Meera Iyer (fictional person), age 52
+Recorded by: Inspector A. Rathore on 17 March 2026 at 12:10 PM
+
+I use the Zentrova app for paying my electricity and mobile bills. My last payment on the app was Rs. 2,340 for the electricity bill on 12 March 2026.
+
+On 16 March 2026 at around 11:05 AM I got a call from +91 90000 99102. A man speaking in Hindi and English said he was calling from Zentrova customer support. He knew my full name, my mobile number and he told me that my last payment of Rs. 2,340 had failed and would be refunded. Because he knew these details, I believed him.
+
+He said a refund request would come on my phone and I should accept it. A request came and I approved it with my UPI PIN. I did not read it carefully. After a few minutes I got an SMS that Rs. 48,500 was debited and sent to sunil.r.pay@okfcb. I called the same number back at 11:20 AM but it was switched off.
+
+I lost Rs. 48,500 in total. I did not share my PIN with anyone on the call. I never gave my details to any other person. I believe my details were taken from the company.
+
+The call lasted about 9 minutes. I do not know the caller and I cannot identify his voice.
+
+Signed: Meera Iyer
+*** END OF FICTIONAL DOCUMENT ***

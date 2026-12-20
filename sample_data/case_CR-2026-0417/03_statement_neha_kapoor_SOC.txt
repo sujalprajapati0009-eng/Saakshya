@@ -1,0 +1,21 @@
+*** FICTIONAL DOCUMENT - SYNTHETIC DATA CREATED FOR HACKDAY 2.0 DEMO ***
+
+STATEMENT OF WITNESS
+Case: FIR No. 0417/2026
+Name: Neha Kapoor (fictional person), Security Operations Centre (SOC) Analyst, Zentrova Payments Pvt. Ltd.
+Recorded by: Inspector A. Rathore on 18 March 2026 at 03:00 PM
+
+I work in the SOC team of Zentrova Payments in the morning shift from 9 AM to 6 PM. Our SIEM tool raises an alert whenever a large number of rows are exported from the production database.
+
+On 14 March 2026 at 09:12 AM I saw a high-severity alert named "BULK_EXPORT_CUSTOMERS". The alert showed that 184,220 rows of the customers table were exported at 02:19 AM by the database user arjun.m. The session had logged in at 02:14 AM from the external IP address 203.0.113.45, which is not an office IP. Our office network uses the range 10.20.0.0/16.
+
+I also noticed two failed login attempts for arjun.m from the same IP address a few minutes before the successful login. The login used the password and the one-time code from the authenticator app, so the person had both factors.
+
+I informed my manager and escalated the incident to the CISO, Mr. D. Bhatt, at 09:40 AM. On the instructions of the CISO, the account arjun.m was disabled at 10:05 AM on 14 March 2026.
+
+I have provided the exported server authentication log to the police in the file named server_auth_log.
+
+I know Arjun Mehta as a colleague. He normally logs in from the office between 9:30 AM and 7 PM. I have not seen him log in at night earlier.
+
+Signed: Neha Kapoor
+*** END OF FICTIONAL DOCUMENT ***

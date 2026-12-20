@@ -1,0 +1,28 @@
+txn_time,utr,debit_upi,credit_upi,amount_inr,status,remarks,note
+11-03-2026 23:12:00,UTR604122838651,kabirtrades@okzen,electricity.board@okfcb,999,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+12-03-2026 12:33:00,UTR604180888161,rohan.d@okzen,cafe.brew@okfcb,560,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+12-03-2026 18:42:10,UTR604119900231,meera.iyer52@okfcb,electricity.board@okfcb,2340,SUCCESS,electricity bill via Zentrova app,FICTIONAL bank data - synthetic
+12-03-2026 20:39:00,UTR604103549113,neha.k@okfcb,electricity.board@okfcb,2340,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+13-03-2026 10:08:00,UTR604101217417,rohan.d@okzen,mobile.recharge@okzen,999,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+13-03-2026 18:03:00,UTR604133176582,arjunmehta.88@okzen,cafe.brew@okfcb,120,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+13-03-2026 19:01:00,UTR604172713994,rohan.d@okzen,electricity.board@okfcb,999,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+14-03-2026 03:20:44,UTR604123987654,kabirtrades@okzen,arjunmehta.88@okzen,100000,SUCCESS,payment,FICTIONAL bank data - synthetic
+14-03-2026 09:43:00,UTR604132044477,arjunmehta.88@okzen,cafe.brew@okfcb,2340,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+14-03-2026 10:16:00,UTR604136782252,rohan.d@okzen,mobile.recharge@okzen,340,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+14-03-2026 10:57:00,UTR604105451621,kabirtrades@okzen,electricity.board@okfcb,780,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+14-03-2026 15:59:00,UTR604187882365,neha.k@okfcb,cafe.brew@okfcb,1500,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+15-03-2026 14:49:00,UTR604136998110,neha.k@okfcb,grocerymart@okfcb,780,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+16-03-2026 11:14:09,UTR604127700112,meera.iyer52@okfcb,sunil.r.pay@okfcb,48500,SUCCESS,collect request approved by payer - remark: refund,FICTIONAL bank data - synthetic
+16-03-2026 11:31:47,UTR604127700598,sunil.r.pay@okfcb,kabirtrades@okzen,45000,SUCCESS,transfer,FICTIONAL bank data - synthetic
+16-03-2026 12:02:13,UTR604127701044,sunil.r.pay@okfcb,CASH-ATM-BOPAL-07,3000,SUCCESS,ATM cash withdrawal from beneficiary a/c 50100234567812,FICTIONAL bank data - synthetic
+16-03-2026 14:37:00,UTR604183876111,neha.k@okfcb,cafe.brew@okfcb,120,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+16-03-2026 15:25:00,UTR604139931838,neha.k@okfcb,grocerymart@okfcb,1500,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+16-03-2026 22:18:00,UTR604120649047,meera.iyer52@okfcb,cafe.brew@okfcb,340,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+17-03-2026 09:19:00,UTR604125561581,kabirtrades@okzen,cafe.brew@okfcb,999,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+17-03-2026 14:36:00,UTR604108181077,meera.iyer52@okfcb,metro.card@okzen,560,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+18-03-2026 08:45:00,UTR604117093304,rohan.d@okzen,electricity.board@okfcb,1500,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+18-03-2026 15:13:00,UTR604155050506,rohan.d@okzen,cafe.brew@okfcb,2340,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+18-03-2026 19:02:00,UTR604141670022,neha.k@okfcb,metro.card@okzen,999,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+18-03-2026 21:23:00,UTR604157535382,meera.iyer52@okfcb,electricity.board@okfcb,2340,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+18-03-2026 23:52:00,UTR604177654122,rohan.d@okzen,mobile.recharge@okzen,120,SUCCESS,merchant payment,FICTIONAL bank data - synthetic
+19-03-2026 12:51:00,UTR604101805191,arjunmehta.88@okzen,cafe.brew@okfcb,999,SUCCESS,merchant payment,FICTIONAL bank data - synthetic

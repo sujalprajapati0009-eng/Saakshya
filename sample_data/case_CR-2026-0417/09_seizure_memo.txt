@@ -1,0 +1,24 @@
+*** FICTIONAL DOCUMENT - SYNTHETIC DATA CREATED FOR HACKDAY 2.0 DEMO ***
+
+SEIZURE MEMO
+Case: FIR No. 0417/2026
+Place of seizure: Residence of Arjun Mehta (fictional address: Flat 12, Shanti Residency, Satellite Road)
+Date and time: 19 March 2026, 02:15 PM to 04:40 PM
+Seizing officer: Inspector A. Rathore
+Panch witnesses: two independent witnesses (fictional), signatures on original
+
+Items seized:
+
+Item 1: Laptop, Dell Latitude 5440, serial number FAKE-DL-55821, found on the study table, powered off at the time of seizure. Sealed in evidence bag EB-0417-01.
+Forensic image taken on site using a hardware write blocker.
+SHA-256 of forensic image: 9f2c4a7d1e8b3f60a5c9d2e7b4f1a8c3d6e9f2a5b8c1d4e7f0a3b6c9d2e5f8a1
+
+Item 2: Mobile phone, black, IMEI 356938035643809 (fictional), with SIM card of mobile number +91 90000 11223. Found in the hand of Arjun Mehta. Placed in a Faraday bag and sealed in evidence bag EB-0417-02.
+
+Item 3: Home Wi-Fi router, ISP label "NetFast Broadband" (fictional), sealed in evidence bag EB-0417-03.
+
+Item 4: One pen drive, 32 GB, red, found in the laptop bag. Sealed in evidence bag EB-0417-04.
+
+All items were sealed in the presence of the panch witnesses and Arjun Mehta, and a copy of this memo was given to him. Chain of custody forms were started for each item.
+
+*** END OF FICTIONAL DOCUMENT ***

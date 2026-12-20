@@ -1,0 +1,23 @@
+*** FICTIONAL DOCUMENT - SYNTHETIC DATA CREATED FOR HACKDAY 2.0 DEMO ***
+
+FIRST INFORMATION REPORT (SUMMARY)
+FIR No.: 0417/2026
+Police Station: City Cyber Crime Cell (fictional)
+Date and time of registration: 17 March 2026 at 11:30 AM
+Investigating Officer: Inspector A. Rathore (fictional)
+
+Complainant 1: Meera Iyer, resident of Navrangpura (fictional person)
+Complainant 2: Zentrova Payments Pvt. Ltd. (fictional company), through its CISO Mr. D. Bhatt
+
+Sections applied: Sections 66C and 66D of the IT Act, 2000, and relevant sections of the Bharatiya Nyaya Sanhita, 2023.
+
+Brief facts of the complaint:
+Complainant Meera Iyer stated that on 16 March 2026 at about 11:05 AM she received a phone call from mobile number +91 90000 99102. The caller claimed to be from "Zentrova customer support" and correctly told her full name, her registered mobile number and the amount of her last transaction on the Zentrova app. Believing the caller, she approved a payment request on her phone. An amount of Rs. 48,500 was debited from her account and credited to the UPI ID sunil.r.pay@okfcb.
+
+On the same day Zentrova Payments Pvt. Ltd. reported that its internal security team had detected a bulk export of the customers table from its production database during the night of 13-14 March 2026. The company suspects that customer data was leaked and is being used by fraudsters to make convincing calls to its customers.
+
+The company named one employee, Arjun Mehta (Database Administrator, employee ID ZP-1042), whose database account "arjun.m" was used for the export.
+
+Action taken: Case registered and taken up for investigation. Requests sent to the telecom service provider for call detail records, to the ISP for IP address subscriber details, and to the banks for UPI transaction details.
+
+*** END OF FICTIONAL DOCUMENT ***

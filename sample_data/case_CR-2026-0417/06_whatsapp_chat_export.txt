@@ -1,0 +1,21 @@
+*** FICTIONAL CHAT EXPORT - SYNTHETIC DATA CREATED FOR HACKDAY 2.0 DEMO ***
+Source: WhatsApp chat extracted from the mobile phone seized from Arjun Mehta (Seizure memo item 2)
+Chat with: Kabir Sethi (+91 90000 77881)
+
+[10/03/26, 8:14:02 PM] Kabir Sethi: Bro, the offer is still on. 2 lakh for the full customer list with phone numbers and last txn.
+[10/03/26, 8:20:45 PM] Arjun Mehta: Too risky. Exports are monitored.
+[10/03/26, 8:21:10 PM] Kabir Sethi: Do it at night, nobody checks at night. Think about it.
+[13/03/26, 9:05:31 PM] Kabir Sethi: Need the full customer dump before Friday. Buyers are waiting.
+[13/03/26, 9:07:12 PM] Arjun Mehta: Ok. Will pull it tonight from home. VPN logs are messy anyway.
+[13/03/26, 9:07:40 PM] Kabir Sethi: Half payment after you send, half next week.
+[13/03/26, 9:08:02 PM] Arjun Mehta: Send to arjunmehta.88@okzen
+[14/03/26, 2:44:51 AM] Arjun Mehta: Called you. Pulling now, almost done.
+[14/03/26, 3:05:17 AM] Arjun Mehta: Done. Uploaded to the drive link. 184k rows.
+[14/03/26, 3:09:30 AM] Kabir Sethi: Got it. Sending half now.
+[14/03/26, 3:21:02 AM] Kabir Sethi: Sent 1 lakh. Check.
+[14/03/26, 3:22:15 AM] Arjun Mehta: Received. Delete this chat.
+[15/03/26, 7:50:03 PM] Kabir Sethi: Calls start tomorrow. Our caller has the list.
+[18/03/26, 10:12:44 PM] Kabir Sethi: Police called the office? Don't say anything. Say we met only once.
+[18/03/26, 10:13:20 PM] Arjun Mehta: Ok.
+
+*** END OF FICTIONAL CHAT EXPORT ***

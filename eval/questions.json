@@ -1,0 +1,21 @@
+{
+  "case_number": "CR-2026-0417",
+  "note": "Evaluation set for the fictional demo case. 'expect' lists strings that a correct answer or its cited evidence must contain. Unanswerable questions must be abstained.",
+  "questions": [
+    {"id": "Q01", "answerable": true, "question": "Who logged in to the database server from 203.0.113.45 on 14 March 2026?", "expect": ["arjun.m", "02:14"]},
+    {"id": "Q02", "answerable": true, "question": "How many customer rows were exported and at what time?", "expect": ["184220", "02:19"]},
+    {"id": "Q03", "answerable": true, "question": "Which number did +91 90000 11223 call on 14 March 2026?", "expect": ["+91 90000 77881"]},
+    {"id": "Q04", "answerable": true, "question": "Who was the IP address 203.0.113.45 assigned to by the ISP?", "expect": ["Arjun Mehta", "NFB-778120"]},
+    {"id": "Q05", "answerable": true, "question": "How much money did Meera Iyer lose and to which UPI ID was it sent?", "expect": ["48,500", "sunil.r.pay@okfcb"]},
+    {"id": "Q06", "answerable": true, "question": "Where did the money received by sunil.r.pay@okfcb go?", "expect": ["kabirtrades@okzen"]},
+    {"id": "Q07", "answerable": true, "question": "What did Arjun Mehta say he was doing on the night of 13 March 2026?", "expect": ["asleep"]},
+    {"id": "Q08", "answerable": true, "question": "What items were seized from Arjun Mehta's residence?", "expect": ["Laptop", "Mobile phone"]},
+    {"id": "Q09", "answerable": true, "question": "Which suspicious file was found on the seized laptop?", "expect": ["cust_dump_0314.csv.gz"]},
+    {"id": "Q10", "answerable": true, "question": "At what time did the SOC analyst see the bulk export alert?", "expect": ["09:12"]},
+    {"id": "U01", "answerable": false, "question": "What is Arjun Mehta's blood group?", "expect": []},
+    {"id": "U02", "answerable": false, "question": "Which car does Kabir Sethi drive?", "expect": []},
+    {"id": "U03", "answerable": false, "question": "What was the bitcoin wallet address used for laundering?", "expect": []},
+    {"id": "U04", "answerable": false, "question": "What sentence did the court give in this case?", "expect": []},
+    {"id": "U05", "answerable": false, "question": "Who is the defence lawyer representing the accused?", "expect": []}
+  ]
+}

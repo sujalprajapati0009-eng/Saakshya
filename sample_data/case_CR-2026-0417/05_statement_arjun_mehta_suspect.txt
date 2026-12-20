@@ -1,0 +1,22 @@
+*** FICTIONAL DOCUMENT - SYNTHETIC DATA CREATED FOR HACKDAY 2.0 DEMO ***
+
+STATEMENT OF PERSON QUESTIONED
+Case: FIR No. 0417/2026
+Name: Arjun Mehta (fictional person), Database Administrator, Zentrova Payments Pvt. Ltd., employee ID ZP-1042
+Mobile number: +91 90000 11223
+Recorded by: Inspector A. Rathore on 19 March 2026 at 11:00 AM
+
+I have been working at Zentrova Payments as a database administrator for three years. My database user name is arjun.m.
+
+On 13 March 2026 I left the office at around 10:30 PM and reached home at about 11 PM. I had dinner and went to sleep at around 11:15 PM. I was asleep the whole night and woke up at 8 AM on 14 March 2026. I did not log in to any office system from my home that night and I did not export any data.
+
+My password and authenticator app may have been stolen. I had shared my laptop with a friend last month for a few days. Someone else must have used my account.
+
+I know Kabir Sethi only slightly. I met him once at a friend's party in January. I have not spoken to him after that and I have no business with him.
+
+I did not receive any money from anyone. My UPI ID is arjunmehta.88@okzen and it is used only for my personal expenses.
+
+I am ready to cooperate with the investigation.
+
+Signed: Arjun Mehta
+*** END OF FICTIONAL DOCUMENT ***

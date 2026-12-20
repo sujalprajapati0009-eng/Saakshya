@@ -1,0 +1,51 @@
+# FICTIONAL SERVER LOG - SYNTHETIC DATA CREATED FOR HACKDAY 2.0 DEMO
+# Exported by Zentrova SOC (fictional). Time zone: IST (+05:30)
+2026-03-12T01:00:05+05:30 host=zp-db-prod-01 event=LOGIN user=ops.backup src_ip=10.20.9.2 method=password+totp result=SUCCESS session=S-83810
+2026-03-12T01:03:05+05:30 host=zp-db-prod-01 event=BACKUP user=ops.backup table=ALL rows=- dest=backup-vault-02 result=SUCCESS
+2026-03-12T01:18:05+05:30 host=zp-db-prod-01 event=LOGOUT user=ops.backup src_ip=10.20.9.2
+2026-03-12T09:24:28+05:30 host=zp-db-prod-01 event=LOGIN user=vikas.p src_ip=10.20.4.11 method=password+totp result=SUCCESS session=S-83709
+2026-03-12T10:09:10+05:30 host=zp-db-prod-01 event=LOGIN user=arjun.m src_ip=10.20.5.17 method=password+totp result=SUCCESS session=S-85561
+2026-03-12T10:39:29+05:30 host=zp-db-prod-01 event=LOGIN user=neha.k src_ip=10.20.3.21 method=password+totp result=SUCCESS session=S-85761
+2026-03-12T10:56:33+05:30 host=zp-db-prod-01 event=LOGIN user=sara.j src_ip=10.20.4.56 method=password+totp result=SUCCESS session=S-82414
+2026-03-12T12:38:35+05:30 host=zp-db-prod-01 event=QUERY user=neha.k table=transactions rows=189 result=SUCCESS
+2026-03-12T13:34:16+05:30 host=zp-db-prod-01 event=QUERY user=vikas.p table=transactions rows=609 result=SUCCESS
+2026-03-12T15:41:42+05:30 host=zp-db-prod-01 event=QUERY user=sara.j table=transactions rows=16 result=SUCCESS
+2026-03-12T16:26:28+05:30 host=zp-db-prod-01 event=LOGOUT user=vikas.p src_ip=10.20.4.11
+2026-03-12T18:22:10+05:30 host=zp-db-prod-01 event=LOGOUT user=arjun.m src_ip=10.20.5.17
+2026-03-12T18:42:29+05:30 host=zp-db-prod-01 event=LOGOUT user=neha.k src_ip=10.20.3.21
+2026-03-12T19:08:33+05:30 host=zp-db-prod-01 event=LOGOUT user=sara.j src_ip=10.20.4.56
+2026-03-13T01:00:05+05:30 host=zp-db-prod-01 event=LOGIN user=ops.backup src_ip=10.20.9.2 method=password+totp result=SUCCESS session=S-87548
+2026-03-13T01:03:05+05:30 host=zp-db-prod-01 event=BACKUP user=ops.backup table=ALL rows=- dest=backup-vault-02 result=SUCCESS
+2026-03-13T01:18:05+05:30 host=zp-db-prod-01 event=LOGOUT user=ops.backup src_ip=10.20.9.2
+2026-03-13T09:07:23+05:30 host=zp-db-prod-01 event=LOGIN user=arjun.m src_ip=10.20.5.17 method=password+totp result=SUCCESS session=S-85103
+2026-03-13T09:08:51+05:30 host=zp-db-prod-01 event=LOGIN user=neha.k src_ip=10.20.3.21 method=password+totp result=SUCCESS session=S-81988
+2026-03-13T09:41:12+05:30 host=zp-db-prod-01 event=LOGIN user=arjun.m src_ip=10.20.5.17 method=password+totp result=SUCCESS session=S-88102
+2026-03-13T09:57:13+05:30 host=zp-db-prod-01 event=LOGIN user=sara.j src_ip=10.20.4.56 method=password+totp result=SUCCESS session=S-86237
+2026-03-13T10:47:19+05:30 host=zp-db-prod-01 event=LOGIN user=vikas.p src_ip=10.20.4.11 method=password+totp result=SUCCESS session=S-84689
+2026-03-13T10:59:19+05:30 host=zp-db-prod-01 event=QUERY user=vikas.p table=transactions rows=690 result=SUCCESS
+2026-03-13T12:10:30+05:30 host=zp-db-prod-01 event=QUERY user=vikas.p table=transactions rows=835 result=SUCCESS
+2026-03-13T13:57:17+05:30 host=zp-db-prod-01 event=QUERY user=sara.j table=transactions rows=271 result=SUCCESS
+2026-03-13T15:11:23+05:30 host=zp-db-prod-01 event=LOGOUT user=arjun.m src_ip=10.20.5.17
+2026-03-13T16:14:13+05:30 host=zp-db-prod-01 event=LOGOUT user=sara.j src_ip=10.20.4.56
+2026-03-13T16:53:19+05:30 host=zp-db-prod-01 event=LOGOUT user=vikas.p src_ip=10.20.4.11
+2026-03-13T17:52:51+05:30 host=zp-db-prod-01 event=LOGOUT user=neha.k src_ip=10.20.3.21
+2026-03-13T22:20:03+05:30 host=zp-db-prod-01 event=LOGOUT user=arjun.m src_ip=10.20.5.17 session=S-88102
+2026-03-14T01:00:05+05:30 host=zp-db-prod-01 event=LOGIN user=ops.backup src_ip=10.20.9.2 method=password+totp result=SUCCESS session=S-80028
+2026-03-14T01:03:05+05:30 host=zp-db-prod-01 event=BACKUP user=ops.backup table=ALL rows=- dest=backup-vault-02 result=SUCCESS
+2026-03-14T01:18:05+05:30 host=zp-db-prod-01 event=LOGOUT user=ops.backup src_ip=10.20.9.2
+2026-03-14T02:11:02+05:30 host=zp-db-prod-01 event=LOGIN user=arjun.m src_ip=203.0.113.45 method=password result=FAILURE reason=bad_password
+2026-03-14T02:12:40+05:30 host=zp-db-prod-01 event=LOGIN user=arjun.m src_ip=203.0.113.45 method=password+totp result=FAILURE reason=bad_totp
+2026-03-14T02:14:33+05:30 host=zp-db-prod-01 event=LOGIN user=arjun.m src_ip=203.0.113.45 method=password+totp result=SUCCESS session=S-88213 vpn=ZentrovaConnect
+2026-03-14T02:19:08+05:30 host=zp-db-prod-01 event=EXPORT user=arjun.m table=customers rows=184220 format=csv columns=name,mobile,last_txn_amount session=S-88213 result=SUCCESS
+2026-03-14T02:27:51+05:30 host=zp-db-prod-01 event=LOGOUT user=arjun.m src_ip=203.0.113.45 session=S-88213
+2026-03-14T09:12:00+05:30 host=siem-01 event=ALERT name=BULK_EXPORT_CUSTOMERS severity=HIGH related_session=S-88213 assigned_to=neha.k
+2026-03-14T09:40:58+05:30 host=zp-db-prod-01 event=LOGIN user=neha.k src_ip=10.20.3.21 method=password+totp result=SUCCESS session=S-83906
+2026-03-14T10:05:00+05:30 host=zp-db-prod-01 event=ACCOUNT_DISABLED user=arjun.m by=soc.admin ticket=INC-2026-0314
+2026-03-14T10:34:29+05:30 host=zp-db-prod-01 event=LOGIN user=sara.j src_ip=10.20.4.56 method=password+totp result=SUCCESS session=S-84765
+2026-03-14T10:50:04+05:30 host=zp-db-prod-01 event=LOGIN user=vikas.p src_ip=10.20.4.11 method=password+totp result=SUCCESS session=S-80989
+2026-03-14T11:00:48+05:30 host=zp-db-prod-01 event=QUERY user=neha.k table=transactions rows=260 result=SUCCESS
+2026-03-14T13:09:21+05:30 host=zp-db-prod-01 event=QUERY user=vikas.p table=transactions rows=63 result=SUCCESS
+2026-03-14T16:47:58+05:30 host=zp-db-prod-01 event=LOGOUT user=neha.k src_ip=10.20.3.21
+2026-03-14T17:17:04+05:30 host=zp-db-prod-01 event=LOGOUT user=vikas.p src_ip=10.20.4.11
+2026-03-14T17:41:29+05:30 host=zp-db-prod-01 event=LOGOUT user=sara.j src_ip=10.20.4.56
+2026-03-14T18:38:24+05:30 host=zp-db-prod-01 event=QUERY user=neha.k table=transactions rows=606 result=SUCCESS

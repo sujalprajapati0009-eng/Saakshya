@@ -1,0 +1,46 @@
+{
+  "export_note": "FICTIONAL email export - synthetic data for HACKDAY 2.0 demo",
+  "case": "FIR 0417/2026",
+  "emails": [
+    {
+      "message_id": "MSG-001",
+      "date": "Sat, 14 Mar 2026 09:40:22 +0530",
+      "from": "neha.k@zentrova.example",
+      "to": "ciso@zentrova.example",
+      "subject": "URGENT: Bulk export of customers table at night",
+      "body": "Sir, SIEM alert BULK_EXPORT_CUSTOMERS. 184,220 customer rows were exported at 02:19 AM today by arjun.m from external IP 203.0.113.45. Two failed logins before success. Requesting approval to disable the account."
+    },
+    {
+      "message_id": "MSG-002",
+      "date": "Sat, 14 Mar 2026 09:52:10 +0530",
+      "from": "ciso@zentrova.example",
+      "to": "neha.k@zentrova.example",
+      "subject": "RE: URGENT: Bulk export of customers table at night",
+      "body": "Approved. Disable arjun.m immediately, preserve all logs, and do not inform the user yet. I will file a police complaint."
+    },
+    {
+      "message_id": "MSG-003",
+      "date": "Sat, 21 Mar 2026 10:15:00 +0530",
+      "from": "lawenforcement@netfast.example",
+      "to": "io.rathore@cybercell.example",
+      "subject": "Reply to notice - IP subscriber details - FIR 0417/2026",
+      "body": "As requested, the public IP address 203.0.113.45 was assigned on 14 March 2026 between 01:00 and 04:00 IST to broadband account NFB-778120, subscriber name Arjun Mehta, installation address Flat 12, Shanti Residency, Satellite Road. This is fictional test data."
+    },
+    {
+      "message_id": "MSG-004",
+      "date": "Mon, 23 Mar 2026 16:45:30 +0530",
+      "from": "nodal.officer@fcb-bank.example",
+      "to": "io.rathore@cybercell.example",
+      "subject": "Reply to notice - UPI beneficiary details - FIR 0417/2026",
+      "body": "UPI ID sunil.r.pay@okfcb is linked to savings account no. 50100234567812 in the name of Sunil Rawat, opened on 02 February 2026 with KYC address in Bopal. The account received Rs. 48,500 on 16 March 2026 and transferred Rs. 45,000 to kabirtrades@okzen the same day. Account has been frozen. Fictional test data."
+    },
+    {
+      "message_id": "MSG-005",
+      "date": "Tue, 24 Mar 2026 11:05:00 +0530",
+      "from": "nodal.officer@zen-bank.example",
+      "to": "io.rathore@cybercell.example",
+      "subject": "Reply to notice - UPI ID owner details - FIR 0417/2026",
+      "body": "UPI ID kabirtrades@okzen belongs to Kabir Sethi, registered mobile +91 90000 77881. UPI ID arjunmehta.88@okzen belongs to Arjun Mehta, registered mobile +91 90000 11223. A credit of Rs. 1,00,000 from kabirtrades@okzen to arjunmehta.88@okzen was made on 14 March 2026 (UTR604123987654). Fictional test data."
+    }
+  ]
+}
